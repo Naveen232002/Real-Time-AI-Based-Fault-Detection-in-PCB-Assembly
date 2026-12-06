@@ -1,0 +1,61 @@
+# Files that stay on this PC and are not uploaded to GitHub.
+
+# ---- Python environment and caches ------------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+
+# ---- data sets and the training pictures cut out of them (the download scripts are kept) -
+pcb_defect_n6/dataset/
+pcb_defect_n6/components/dataset/
+pcb_defect_n6/components/views/
+pcb_defect_n6/components/views_camera/
+pcb_defect_n6/tilemap/cache/
+pcb_defect_n6/hf_model/
+
+# ---- training runs, checkpoints and intermediate results ---------------------------------
+pcb_defect_n6/tilemap/runs/
+pcb_defect_n6/tilemap/weights/
+pcb_defect_n6/components/runs/
+pcb_defect_n6/onnx/
+*.pt
+*.npz
+*.log
+*.err
+
+# ---- build output of the firmware and work folders of ST Edge AI Core --------------------
+build/
+*.exe
+pcb_defect_n6/firmware/Model/st_ai_ws_*/
+pcb_defect_n6/firmware/Model/st_ai_output*/
+
+# ---- first trial with the published YOLO26m network and ST's stock example (large files) -
+pcb_defect_n6/firmware/Model/NUCLEO-N657X0-Q/*.hex
+pcb_defect_n6/firmware/Model/NUCLEO-N657X0-Q/*.bin
+pcb_defect_n6/firmware/Model/NUCLEO-N657X0-Q_stock_tiny_yolo_v2/
+pcb_defect_n6/firmware/Model/*.tflite
+pcb_defect_n6/release/4_network_weights.hex
+
+# ---- unchanged software packages of ST; README.md says where they come from --------------
+STM32Cube_FW_N6/
+pcb_defect_n6/firmware/Middlewares/
+camera_capture_fullres/Lib/
+
+# ---- documents kept outside the repository -----------------------------------------------
+report/
+/STM32N6_PCB_INSPECTION_EXPLAINED.txt
+/MIPI_CSI2_PROTOCOL_EXPLAINED.txt
+/MODEL_TO_C_AND_H_EXPLAINED.txt
+/TILEMAP_AND_DEFECT_DETECTION_ARCHITECTURE.txt
+pcb_defect_n6/tools/explanation_template.txt
+pcb_defect_n6/tools/make_explanation.py
+
+# ---- backups, archives, notes about this PC and documents of other authors ---------------
+_backup_before_path_fix_2026-12-04/
+backup_before_standalone/
+AFTER_MOVE_NOTES.md
+case_refs/
+*.zip
+
+# ---- slicer projects: they carry the user number of the slicer account; the STL files stay -
+*.3mf

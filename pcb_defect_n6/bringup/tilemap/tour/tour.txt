@@ -1,0 +1,18 @@
+--- keys 0a
+camera: view 1944 x 1944 sensor pixels at (0, 0), zoom 100 %, 5.06 sensor pixels per network pixel
+[ 114 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.07 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 28.8 % | 0 defect group(s), 0 tile(s)
+--- keys 7a
+camera: view 648 x 648 sensor pixels at (162, 0), zoom 300 %, 1.68 sensor pixels per network pixel
+[ 120 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.41 ms, NPU 16.07 ms (max 16.09), post 0.20 ms, frame to result 17.7 ms | cpu 34.1 % | 0 defect group(s), 0 tile(s)
+--- keys 4a
+camera: view 648 x 648 sensor pixels at (162, 648), zoom 300 %, 1.68 sensor pixels per network pixel
+[ 126 s] camera 31.0 fps, analysed 30.0 fps (0 skipped) | copy 1.42 ms, NPU 16.07 ms (max 16.08), post 0.21 ms, frame to result 17.7 ms | cpu 36.8 % | 0 defect group(s), 0 tile(s)
+--- keys 1a
+camera: view 648 x 648 sensor pixels at (162, 1294), zoom 300 %, 1.68 sensor pixels per network pixel
+[ 133 s] camera 30.0 fps, analysed 31.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+--- keys 4a++
+camera: view 414 x 414 sensor pixels at (280, 764), zoom 469 %, 1.07 sensor pixels per network pixel
+[ 140 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 30.2 % | 0 defect group(s), 0 tile(s)
+--- keys 5
+camera: view 648 x 648 sensor pixels at (972, 648), zoom 300 %, 1.68 sensor pixels per network pixel
+[ 145 s] camera 29.9 fps, analysed 30.9 fps (0 skipped) | copy 1.43 ms, NPU 16.07 ms (max 16.09), post 0.21 ms, frame to result 17.7 ms | cpu 36.0 % | 0 defect group(s), 0 tile(s)

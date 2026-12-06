@@ -1,0 +1,62 @@
+[
+ {
+  "keys": "0",
+  "view": "1944 x 1944 sensor pixels at (324, 0), zoom 100 %, 5.06 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 48.06553367332176
+ },
+ {
+  "keys": "7",
+  "view": "648 x 648 sensor pixels at (324, 0), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 48.560874656394674
+ },
+ {
+  "keys": "8",
+  "view": "648 x 648 sensor pixels at (972, 0), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 50.081124764901624
+ },
+ {
+  "keys": "9",
+  "view": "648 x 648 sensor pixels at (1620, 0), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 48.25189887152778
+ },
+ {
+  "keys": "4",
+  "view": "648 x 648 sensor pixels at (324, 648), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 56.90198884186921
+ },
+ {
+  "keys": "5",
+  "view": "648 x 648 sensor pixels at (972, 648), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 57.215377242476855
+ },
+ {
+  "keys": "6",
+  "view": "648 x 648 sensor pixels at (1620, 648), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 48.57692916304977
+ },
+ {
+  "keys": "1",
+  "view": "648 x 648 sensor pixels at (324, 1294), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 64.6072839807581
+ },
+ {
+  "keys": "2",
+  "view": "648 x 648 sensor pixels at (972, 1294), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 52.8084400318287
+ },
+ {
+  "keys": "3",
+  "view": "648 x 648 sensor pixels at (1620, 1294), zoom 300 %, 1.68 sensor pixels per network pixel",
+  "groups": [],
+  "brightness": 60.99738679108796
+ }
+]

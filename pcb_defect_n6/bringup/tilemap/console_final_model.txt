@@ -1,0 +1,69 @@
+
+========================================
+PCB defect tile-map detector (FreeRTOS V10.6.2)
+Build: Nov 28 2026 04:26:33, GCC 14.3.1, HAL 1.3.0, ST Edge AI 4.0.1
+CPU 800 MHz, 100 ms of kernel ticks = 99955 us of TIM4
+Resets since the last start: reset-pin software
+========================================
+display: USB video 288 x 288 YUY2, 12 pixels per tile
+network: weights at 0x70380000, 1564464 bytes, CRC-32 CF4EBB64: checked in 33 ms
+network: pcb_tilemap_fpn_384_e160_int8_OE_3_3_1 (tile map, YOLOv8n backbone + pyramid step, 384x384 int8, 160 epochs)
+network: input 384 x 384 RGB at 0x34200000, output 24 x 24 tiles x 9 classes at 0x34214880, logit step 0.0627
+network: class 0 insufficient flagged from logit -0.25 (score 44 %)
+network: class 1 excess       flagged from logit -0.25 (score 44 %)
+network: class 2 bridge       flagged from logit +0.00 (score 50 %)
+network: class 3 void         flagged from logit -0.25 (score 44 %)
+network: class 4 missing      flagged from logit +1.00 (score 73 %)
+network: class 5 shifted      flagged from logit +0.50 (score 62 %)
+network: class 6 burn         flagged from logit +1.00 (score 73 %)
+network: class 7 damage       flagged from logit +0.75 (score 68 %)
+network: class 8 oxidation    flagged from logit +1.50 (score 82 %)
+camera: sensor 2592 x 1944 at 30 frames/s
+camera: view 1944 x 1944 sensor pixels at (324, 0), zoom 100 %, 5.06 sensor pixels per network pixel
+start-up complete; keys: + - zoom, w a s d move, 1..9 section, 0 whole picture, ? help
+camera: network pipe buffers of the first frames: ABABABAB (A=0x34066540, B=0x34300000)
+[   2 s] camera 29.0 fps, analysed 29.0 fps (0 skipped) | copy 1.37 ms, NPU 16.07 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 27.2 % | 0 defect group(s), 0 tile(s)
+[   3 s] camera 31.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+[   4 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.2 % | 0 defect group(s), 0 tile(s)
+[   5 s] camera 29.8 fps, analysed 30.8 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.8 % | 0 defect group(s), 0 tile(s)
+[   6 s] camera 30.2 fps, analysed 30.2 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+[   7 s] camera 31.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.3 % | 0 defect group(s), 0 tile(s)
+[   8 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.3 % | 0 defect group(s), 0 tile(s)
+[   9 s] camera 30.0 fps, analysed 31.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+[  10 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.8 % | 0 defect group(s), 0 tile(s)
+[  11 s] camera 31.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+  task          prio  state      cpu %   stack free (words)
+  monitor          4  running      3.0   1862
+  IDLE             0  ready       69.1   1002
+  display         16  blocked      5.3   1908
+  camera          30  blocked      1.1   1914
+  Tmr Svc          2  blocked      0.0   480
+  inference       26  suspended    5.0   1891
+  ud              18  blocked     16.2   980
+  irq             28  blocked      0.0   933
+  console          6  blocked      0.0   982
+  camera pipe errors: 0
+[  12 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 36.5 % | 0 defect group(s), 0 tile(s)
+[  13 s] camera 30.0 fps, analysed 31.0 fps (0 skipped) | copy 1.38 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+[  14 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.8 % | 0 defect group(s), 0 tile(s)
+[  15 s] camera 31.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+[  16 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.07 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.2 % | 0 defect group(s), 0 tile(s)
+[  17 s] camera 29.9 fps, analysed 30.9 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.8 % | 0 defect group(s), 0 tile(s)
+[  18 s] camera 30.1 fps, analysed 30.1 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+[  19 s] camera 31.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+[  20 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.07 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.3 % | 0 defect group(s), 0 tile(s)
+[  21 s] camera 29.9 fps, analysed 30.9 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.8 % | 0 defect group(s), 0 tile(s)
+  task          prio  state      cpu %   stack free (words)
+  monitor          4  running      3.1   1844
+  IDLE             0  ready       69.9   1002
+  display         16  blocked      5.0   1902
+  camera          30  blocked      1.1   1914
+  Tmr Svc          2  blocked      0.0   480
+  ud              18  blocked     15.4   978
+  inference       26  blocked      5.3   1881
+  console          6  blocked      0.0   982
+  irq             28  blocked      0.0   933
+  camera pipe errors: 0
+[  22 s] camera 30.1 fps, analysed 30.1 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 37.6 % | 0 defect group(s), 0 tile(s)
+[  23 s] camera 31.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.4 % | 0 defect group(s), 0 tile(s)
+[  24 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.06 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 29.2 % | 0 defect group(s), 0 tile(s)

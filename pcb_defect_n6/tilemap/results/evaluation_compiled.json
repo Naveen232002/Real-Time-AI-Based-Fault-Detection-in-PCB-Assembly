@@ -1,0 +1,415 @@
+{
+ "description": "tile map, YOLOv8n backbone + pyramid step, 384x384 int8, 160 epochs",
+ "size": 384,
+ "class_names": [
+  "insufficient_solder",
+  "excess_solder",
+  "solder_bridge",
+  "solder_void",
+  "missing_component",
+  "shifted_component",
+  "burn",
+  "physical_damage",
+  "oxidation"
+ ],
+ "beta": 1.0,
+ "thresholds": [
+  -0.25,
+  -0.25,
+  0.0,
+  -0.25,
+  1.0,
+  0.5,
+  1.0,
+  0.75,
+  1.5
+ ],
+ "test_zoom1": {
+  "per_class": [
+   {
+    "boxes": 186,
+    "found": 166,
+    "found_any_class": 166,
+    "false_groups": 32,
+    "recall": 0.8924731182795699,
+    "precision": 0.8383838383838383
+   },
+   {
+    "boxes": 115,
+    "found": 73,
+    "found_any_class": 73,
+    "false_groups": 5,
+    "recall": 0.6347826086956522,
+    "precision": 0.9358974358974359
+   },
+   {
+    "boxes": 181,
+    "found": 151,
+    "found_any_class": 152,
+    "false_groups": 2,
+    "recall": 0.8342541436464088,
+    "precision": 0.9869281045751634
+   },
+   {
+    "boxes": 28,
+    "found": 3,
+    "found_any_class": 23,
+    "false_groups": 5,
+    "recall": 0.10714285714285714,
+    "precision": 0.375
+   },
+   {
+    "boxes": 74,
+    "found": 53,
+    "found_any_class": 54,
+    "false_groups": 1,
+    "recall": 0.7162162162162162,
+    "precision": 0.9814814814814815
+   },
+   {
+    "boxes": 31,
+    "found": 29,
+    "found_any_class": 29,
+    "false_groups": 5,
+    "recall": 0.9354838709677419,
+    "precision": 0.8529411764705882
+   },
+   {
+    "boxes": 32,
+    "found": 15,
+    "found_any_class": 15,
+    "false_groups": 0,
+    "recall": 0.46875,
+    "precision": 1.0
+   },
+   {
+    "boxes": 16,
+    "found": 12,
+    "found_any_class": 13,
+    "false_groups": 0,
+    "recall": 0.75,
+    "precision": 1.0
+   },
+   {
+    "boxes": 0,
+    "found": 0,
+    "found_any_class": 0,
+    "false_groups": 0,
+    "recall": NaN,
+    "precision": NaN
+   }
+  ],
+  "boxes": 663,
+  "found": 502,
+  "found_any_class": 525,
+  "false_groups": 50,
+  "views": 686,
+  "clean_views": 427,
+  "clean_views_flagged": 9,
+  "defective_views": 259,
+  "defective_views_flagged": 212,
+  "tile_average_precision": [
+   0.8884,
+   0.6568,
+   0.8327,
+   0.2004,
+   0.94,
+   0.9459,
+   0.8039,
+   0.8633,
+   null
+  ],
+  "tile_map": 0.7664
+ },
+ "test_zoom2": {
+  "per_class": [
+   {
+    "boxes": 189,
+    "found": 166,
+    "found_any_class": 167,
+    "false_groups": 45,
+    "recall": 0.8783068783068783,
+    "precision": 0.7867298578199052
+   },
+   {
+    "boxes": 116,
+    "found": 85,
+    "found_any_class": 85,
+    "false_groups": 10,
+    "recall": 0.7327586206896551,
+    "precision": 0.8947368421052632
+   },
+   {
+    "boxes": 195,
+    "found": 163,
+    "found_any_class": 166,
+    "false_groups": 25,
+    "recall": 0.8358974358974359,
+    "precision": 0.8670212765957447
+   },
+   {
+    "boxes": 28,
+    "found": 19,
+    "found_any_class": 24,
+    "false_groups": 1,
+    "recall": 0.6785714285714286,
+    "precision": 0.95
+   },
+   {
+    "boxes": 78,
+    "found": 63,
+    "found_any_class": 64,
+    "false_groups": 0,
+    "recall": 0.8076923076923077,
+    "precision": 1.0
+   },
+   {
+    "boxes": 31,
+    "found": 27,
+    "found_any_class": 27,
+    "false_groups": 7,
+    "recall": 0.8709677419354839,
+    "precision": 0.7941176470588235
+   },
+   {
+    "boxes": 39,
+    "found": 17,
+    "found_any_class": 17,
+    "false_groups": 9,
+    "recall": 0.4358974358974359,
+    "precision": 0.6538461538461539
+   },
+   {
+    "boxes": 16,
+    "found": 12,
+    "found_any_class": 13,
+    "false_groups": 3,
+    "recall": 0.75,
+    "precision": 0.8
+   },
+   {
+    "boxes": 0,
+    "found": 0,
+    "found_any_class": 0,
+    "false_groups": 0,
+    "recall": NaN,
+    "precision": NaN
+   }
+  ],
+  "boxes": 692,
+  "found": 552,
+  "found_any_class": 563,
+  "false_groups": 100,
+  "views": 2744,
+  "clean_views": 2206,
+  "clean_views_flagged": 18,
+  "defective_views": 397,
+  "defective_views_flagged": 325,
+  "tile_average_precision": [
+   0.8777,
+   0.7195,
+   0.709,
+   0.6741,
+   0.9027,
+   0.8389,
+   0.5124,
+   0.643,
+   null
+  ],
+  "tile_map": 0.7347
+ },
+ "val_zoom1": {
+  "per_class": [
+   {
+    "boxes": 187,
+    "found": 170,
+    "found_any_class": 170,
+    "false_groups": 12,
+    "recall": 0.9090909090909091,
+    "precision": 0.9340659340659341
+   },
+   {
+    "boxes": 111,
+    "found": 71,
+    "found_any_class": 71,
+    "false_groups": 6,
+    "recall": 0.6396396396396397,
+    "precision": 0.922077922077922
+   },
+   {
+    "boxes": 181,
+    "found": 142,
+    "found_any_class": 143,
+    "false_groups": 6,
+    "recall": 0.7845303867403315,
+    "precision": 0.9594594594594594
+   },
+   {
+    "boxes": 104,
+    "found": 6,
+    "found_any_class": 6,
+    "false_groups": 5,
+    "recall": 0.057692307692307696,
+    "precision": 0.5454545454545454
+   },
+   {
+    "boxes": 74,
+    "found": 46,
+    "found_any_class": 47,
+    "false_groups": 0,
+    "recall": 0.6216216216216216,
+    "precision": 1.0
+   },
+   {
+    "boxes": 31,
+    "found": 25,
+    "found_any_class": 25,
+    "false_groups": 1,
+    "recall": 0.8064516129032258,
+    "precision": 0.9615384615384616
+   },
+   {
+    "boxes": 31,
+    "found": 14,
+    "found_any_class": 14,
+    "false_groups": 0,
+    "recall": 0.45161290322580644,
+    "precision": 1.0
+   },
+   {
+    "boxes": 15,
+    "found": 11,
+    "found_any_class": 11,
+    "false_groups": 0,
+    "recall": 0.7333333333333333,
+    "precision": 1.0
+   },
+   {
+    "boxes": 0,
+    "found": 0,
+    "found_any_class": 0,
+    "false_groups": 0,
+    "recall": NaN,
+    "precision": NaN
+   }
+  ],
+  "boxes": 734,
+  "found": 485,
+  "found_any_class": 487,
+  "false_groups": 30,
+  "views": 687,
+  "clean_views": 433,
+  "clean_views_flagged": 8,
+  "defective_views": 254,
+  "defective_views_flagged": 187,
+  "tile_average_precision": [
+   0.9518,
+   0.7573,
+   0.8367,
+   0.1748,
+   0.9465,
+   0.9544,
+   0.7576,
+   0.8449,
+   null
+  ],
+  "tile_map": 0.778
+ },
+ "val_zoom2": {
+  "per_class": [
+   {
+    "boxes": 199,
+    "found": 188,
+    "found_any_class": 188,
+    "false_groups": 31,
+    "recall": 0.9447236180904522,
+    "precision": 0.8584474885844748
+   },
+   {
+    "boxes": 112,
+    "found": 90,
+    "found_any_class": 90,
+    "false_groups": 31,
+    "recall": 0.8035714285714286,
+    "precision": 0.743801652892562
+   },
+   {
+    "boxes": 200,
+    "found": 173,
+    "found_any_class": 175,
+    "false_groups": 45,
+    "recall": 0.865,
+    "precision": 0.7935779816513762
+   },
+   {
+    "boxes": 104,
+    "found": 36,
+    "found_any_class": 36,
+    "false_groups": 9,
+    "recall": 0.34615384615384615,
+    "precision": 0.8
+   },
+   {
+    "boxes": 76,
+    "found": 51,
+    "found_any_class": 52,
+    "false_groups": 2,
+    "recall": 0.6710526315789473,
+    "precision": 0.9622641509433962
+   },
+   {
+    "boxes": 29,
+    "found": 23,
+    "found_any_class": 23,
+    "false_groups": 12,
+    "recall": 0.7931034482758621,
+    "precision": 0.6571428571428571
+   },
+   {
+    "boxes": 36,
+    "found": 20,
+    "found_any_class": 21,
+    "false_groups": 18,
+    "recall": 0.5555555555555556,
+    "precision": 0.5263157894736842
+   },
+   {
+    "boxes": 15,
+    "found": 12,
+    "found_any_class": 12,
+    "false_groups": 4,
+    "recall": 0.8,
+    "precision": 0.75
+   },
+   {
+    "boxes": 0,
+    "found": 0,
+    "found_any_class": 0,
+    "false_groups": 0,
+    "recall": NaN,
+    "precision": NaN
+   }
+  ],
+  "boxes": 771,
+  "found": 593,
+  "found_any_class": 597,
+  "false_groups": 152,
+  "views": 2748,
+  "clean_views": 2222,
+  "clean_views_flagged": 56,
+  "defective_views": 413,
+  "defective_views_flagged": 355,
+  "tile_average_precision": [
+   0.9444,
+   0.7562,
+   0.6776,
+   0.4476,
+   0.9047,
+   0.8075,
+   0.4435,
+   0.511,
+   null
+  ],
+  "tile_map": 0.6866
+ }
+}

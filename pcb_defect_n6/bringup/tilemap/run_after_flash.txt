@@ -1,0 +1,28 @@
+external flash: no answer (-5), restarting through Standby
+
+========================================
+PCB defect tile-map detector (FreeRTOS V10.6.2)
+Build: Nov 28 2026 03:48:49, GCC 14.3.1, HAL 1.3.0, ST Edge AI 4.0.1
+CPU 800 MHz, 100 ms of kernel ticks = 99955 us of TIM4
+Resets since the last start: reset-pin software watchdog
+========================================
+display: USB video 288 x 288 YUY2, 12 pixels per tile
+network: pcb_tilemap_fpn_384_int8_OE_3_3_1 (YOLOv8n backbone + FPN tile map, 384x384, int8 (run fpn_384, 80 epochs))
+network: input 384 x 384 RGB at 0x34200000, output 24 x 24 tiles x 9 classes at 0x34214880, logit step 0.0627
+network: class 0 insufficient flagged from logit -0.25 (score 44 %)
+network: class 1 excess       flagged from logit -0.75 (score 32 %)
+network: class 2 bridge       flagged from logit -0.25 (score 44 %)
+network: class 3 void         flagged from logit -0.50 (score 38 %)
+network: class 4 missing      flagged from logit -0.25 (score 44 %)
+network: class 5 shifted      flagged from logit -0.25 (score 44 %)
+network: class 6 burn         flagged from logit +0.25 (score 56 %)
+network: class 7 damage       flagged from logit +0.25 (score 56 %)
+network: class 8 oxidation    flagged from logit +0.75 (score 68 %)
+camera: sensor 2592 x 1944 at 30 frames/s
+camera: view 1944 x 1944 sensor pixels at (324, 0), zoom 100 %, 5.06 sensor pixels per network pixel
+start-up complete; keys: + - zoom, w a s d move, 1..9 section, 0 whole picture, ? help
+camera: network pipe buffers of the first frames: ABABABAB (A=0x34066340, B=0x34300000)
+[   2 s] camera 29.0 fps, analysed 29.0 fps (0 skipped) | copy 1.36 ms, NPU 16.07 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 26.5 % | 0 defect group(s), 0 tile(s)
+[   3 s] camera 31.0 fps, analysed 30.0 fps (0 skipped) | copy 1.36 ms, NPU 16.07 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 28.4 % | 0 defect group(s), 0 tile(s)
+[   4 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.36 ms, NPU 16.07 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 28.3 % | 0 defect group(s), 0 tile(s)
+[   5 s] camera 30.0 fps, analysed 30.0 fps (0 skipped) | copy 1.37 ms, NPU 16.07 ms (max 16.07), post 0.20 ms, frame to result 17.6 ms | cpu 28.3 % | 0 defect group(s), 0 tile(s)
